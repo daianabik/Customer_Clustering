@@ -27,8 +27,10 @@ build/
 Thumbs.db
 
 # Data (large files — not for git)
-data/raw/
-data/processed/
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
 
 # Environment variables
 .env

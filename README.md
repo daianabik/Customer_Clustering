@@ -37,10 +37,6 @@ Customer_Clustering/
 │   ├── raw/              # Original dataset
 │   └── processed/        # Cleaned & engineered features
 ├── notebooks/            # Jupyter notebooks (analysis pipeline)
-├── src/                  # Reusable Python modules
-├── models/               # Saved clustering models
-├── reports/
-│   └── figures/          # Visualizations and plots
 ├── requirements.txt      # Python dependencies
 └── README.md
 ```
